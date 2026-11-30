@@ -1,6 +1,6 @@
 # xServer agent installer (Windows) - https://github.com/Mohamad-AlSayed/xserver-install
 #
-#   & ([scriptblock]::Create((iwr -UseBasicParsing https://raw.githubusercontent.com/Mohamad-AlSayed/xserver-install/main/install.ps1))) <install-code>
+#   & ([scriptblock]::Create((iwr -UseBasicParsing https://raw.githubusercontent.com/Mohamad-AlSayed/xserver-install/main/install.ps1).Content)) <install-code>
 #
 # The agent is downloaded from the xServer platform, and runs ONLY if its SHA-256 is in agents.sha256 here -
 # a list kept outside the platform, so a tampered download (or a compromised platform) can't install anything.

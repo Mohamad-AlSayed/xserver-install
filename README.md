@@ -8,7 +8,7 @@ The official way to add a server to xServer. The install code comes from **xServ
 
 **Windows** (PowerShell as Administrator):
 
-    & ([scriptblock]::Create((iwr -UseBasicParsing https://raw.githubusercontent.com/Mohamad-AlSayed/xserver-install/main/install.ps1))) <install-code>
+    & ([scriptblock]::Create((iwr -UseBasicParsing https://raw.githubusercontent.com/Mohamad-AlSayed/xserver-install/main/install.ps1).Content)) <install-code>
 
 ## Why it lives here
 
