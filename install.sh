@@ -3,7 +3,7 @@
 #
 #   curl -fsSL https://raw.githubusercontent.com/Mohamad-AlSayed/xserver-install/main/install.sh | sudo bash -s -- <install-code>
 #
-# The agent is downloaded from the xServer platform, and runs ONLY if its SHA-256 is in agents.sha256 here —
+# The agent is downloaded from the xServer platform, and runs ONLY if its SHA-256 is in agents.sha256 here -
 # a list kept outside the platform, so a tampered download (or a compromised platform) can't install anything.
 # Later updates are checked by the agent itself against the xServer signing key.
 set -euo pipefail
