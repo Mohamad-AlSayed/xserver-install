@@ -1,4 +1,4 @@
-# xServer agent installer (Windows) — https://github.com/Mohamad-AlSayed/xserver-install
+# xServer agent installer (Windows) - https://github.com/Mohamad-AlSayed/xserver-install
 #
 #   & ([scriptblock]::Create((iwr -UseBasicParsing https://raw.githubusercontent.com/Mohamad-AlSayed/xserver-install/main/install.ps1))) <install-code>
 #
@@ -12,7 +12,7 @@ $id = [Security.Principal.WindowsIdentity]::GetCurrent()
 if (-not ([Security.Principal.WindowsPrincipal]$id).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) {
   throw 'Please run PowerShell as Administrator.'
 }
-if ($Code -notmatch '^xse_[a-f0-9]{32}$') { throw 'Give the install code from xServer → Add server.' }
+if ($Code -notmatch '^xse_[a-f0-9]{32}$') { throw 'Give the install code from xServer > Add server.' }
 if ($Base -notmatch '^https://[A-Za-z0-9.-]+$') { throw 'The platform address must be https://<name>.' }
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $f = Join-Path $env:TEMP 'xserver-agent.exe'

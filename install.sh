@@ -1,5 +1,5 @@
 #!/bin/bash
-# xServer agent installer (Linux) — https://github.com/Mohamad-AlSayed/xserver-install
+# xServer agent installer (Linux) - https://github.com/Mohamad-AlSayed/xserver-install
 #
 #   curl -fsSL https://raw.githubusercontent.com/Mohamad-AlSayed/xserver-install/main/install.sh | sudo bash -s -- <install-code>
 #
@@ -12,7 +12,7 @@ BASE="${2:-https://xserver.cv}"
 LIST="https://raw.githubusercontent.com/Mohamad-AlSayed/xserver-install/main/agents.sha256"
 
 if [ "$(id -u)" != 0 ]; then echo "Please run as root: curl ... | sudo bash -s -- <install-code>"; exit 1; fi
-if ! [[ "$CODE" =~ ^xse_[a-f0-9]{32}$ ]]; then echo "Give the install code from xServer → Add server."; exit 1; fi
+if ! [[ "$CODE" =~ ^xse_[a-f0-9]{32}$ ]]; then echo "Give the install code from xServer > Add server."; exit 1; fi
 if ! [[ "$BASE" =~ ^https://[A-Za-z0-9.-]+$ ]]; then echo "The platform address must be https://<name>."; exit 1; fi
 case "$(uname -m)" in
   x86_64|amd64) A=amd64 ;;
