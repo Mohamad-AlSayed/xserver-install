@@ -1,0 +1,1 @@
+# VM templates for new Proxmox nodes: <sha256>  tpl-<vmid>.vma.zst <vmid>  (from pvenode/export-templates.sh)
