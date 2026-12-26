@@ -1,6 +1,6 @@
 237448478cc2e5741fc9f02ffd8910281a6928093b5a15dd6825cb6957bc6fa7  xserver-agent-linux-amd64 0.16.0
 864a512b53c0fafed2702f3adacb830bc6092f1ba8faafe76e820dc533a15562  xserver-agent-linux-arm64 0.16.0
 14dff26a9e1e0c70935c6be4d574577886dd6492e7592f7ba8b27394832b3591  xserver-agent-windows-amd64.exe 0.16.0
-0903db72972a6bc0f0cd29067bf0c6a87fab73e5635d24521f89defc183d907b  xserver-agent-linux-amd64 0.18.0
-642972c322180cc0eb43da76fb309437ababb0ef036aa3a3eeaa44339c51b5f6  xserver-agent-linux-arm64 0.18.0
-4ab79c36785099b6f1b6badfd10c817b358dc4c0065b0baaec53e2f9d0a0573a  xserver-agent-windows-amd64.exe 0.18.0
+f2d6320e29e72802458410fda09730aacfbf82638eac29766e12559f9bd1f71a  xserver-agent-linux-amd64 0.18.1
+88cc8abb781587a4a0eabf8915e9ef5d1142d0e3dd387138608fc8f869ea3a35  xserver-agent-linux-arm64 0.18.1
+24fd3d17f305713b531ebc5cd6a2ef9eb351f612995fd40daf6cc21c80ecbe88  xserver-agent-windows-amd64.exe 0.18.1
